@@ -1,6 +1,6 @@
 # CRC-Prediction
 
-A research project for colorectal cancer (CRC) prediction using artificial intelligence and machine learning methods.
+A research project for colorectal cancer (CRC) prediction using artificial intelligence.
 
 The related code will be released soon.
 
