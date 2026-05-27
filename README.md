@@ -18,7 +18,7 @@ This repository is intended for:
 
 The online CRC prediction system is available at: 
 <p>
-  <a href="xxx" style="font-size: 24px; font-weight: bold; color: blue;">
+  <a href="http://8.153.72.192:8888" style="font-size: 24px; font-weight: bold; color: blue;">
     8.153.72.192:8888
   </a>
 </p>
