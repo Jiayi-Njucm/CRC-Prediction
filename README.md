@@ -13,9 +13,14 @@ This repository is intended for:
 - Machine learning modeling
 - Explainable AI analysis
 - Clinical data analysis
-- 
+
 ## Website
 
-The online CRC prediction system is available at:8.153.72.192:8888
+The online CRC prediction system is available at: 
+<p>
+  <a href="xxx" style="font-size: 24px; font-weight: bold; color: blue;">
+    8.153.72.192:8888
+  </a>
+</p>
 
 More details will be available in future updates.
